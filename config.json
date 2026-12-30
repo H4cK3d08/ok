@@ -1,7 +1,7 @@
 {
   "app_live": true,
-  "latest_version_code": 7,
-  "update_url": "https://player.velzorix.in",
+  "latest_version_code": 11,
+  "update_url": "https://play.google.com/store/apps/details?id=vzxplayer.velzorix.in",
   "force_update": true,
   "message": "Welcome",
   "show_message": false 
